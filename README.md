@@ -194,3 +194,7 @@ node tools/broker.js          lokalny broker; potem przyklady/1-glosowanie.html?
 ```
 
 Klient MQTT pochodzi z [CappyPlannera](https://github.com/thecappiestsoft/CappyPlanner), generator QR z [CappyCad](https://github.com/thecappiestsoft/CappyCad) (oba MIT, CappySoft.pl). „QR Code” to znak towarowy DENSO WAVE INCORPORATED. Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
