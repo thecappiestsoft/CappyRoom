@@ -1,5 +1,10 @@
 # Zmiany
 
+## 1.1.1 (27.12.2026), protokół 1
+
+- Dostępność: błędny kod oznacza pole jako niepoprawne (`aria-invalid`), obwódka fokusu ma kontrast ponad 3 : 1 na jasnym tle, osoby rozłączone na liście mają czytelny napis.
+- Protokół bez zmian.
+
 ## 1.1.0 (22.12.2026), protokół 1
 
 - Wspólny dokument `room.doc` z rolami „tylko ogląda” i „może edytować”, regułą `setEditGuard` i kursorami (`cast`).
